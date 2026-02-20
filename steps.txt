@@ -1,0 +1,77 @@
+#STEPS 
+
+#1
+#foundation era 1940-1950s
+#Key Idea
+#birth of AI
+#can machine think ?
+#AI begins as research field.
+
+#2
+#Early Symbolic AI 1950-1960s
+#Key Idea
+#Intelligence through rules and logic
+#Machine tried to mimic human reasoning using logic
+
+#3
+#First AI Winter 1970s
+#Key Issue
+#over promises and under-delivery
+#AI research slowed down
+
+#4
+#Expert Systems Boom 1980s
+#Key Idea
+#encode human expert knowledge
+#commercial success revived AI
+
+#5
+#Second AI Winter 1990s
+#Key Issue
+#expert systems were expensive and hard to maintain
+#funding dropped again
+#AI expansion reduced
+
+#6
+#Machine Learning Revolution 1990-2000s
+#Key Idea
+#Machine learn from data 
+#rise of statistical models
+#shift from rule based --> data driven AI
+
+#7
+#Big data and deep learning 2000-2015
+#Key Idea/Breakthrough
+#Deep Neural Networks
+#DL becomes dominant
+#Big data :- is massive amounts of information that AI analysis to learn, think and make smart decisions
+#Deep Learning :- is an AI technique that uses multi layered neural networks to learn complex patterns from large amounts of data
+
+#8
+#AI 90's mainstream 2015-20
+#Key Idea
+#Virtual Assistance (siri, alexa)
+#Healthcare
+#Finance
+#Sales
+#Self Driving Cars
+#E-commerce
+
+#9
+#Generative AI Era 2020-Present
+#Key Idea
+#AI creates content
+#LLM
+#GPT models, chat gpt
+#AI image creations(gemma)
+#AI vedio code generation(mistral)
+#AI move from Prediction-->creation
+
+#10
+#Current Focus  2023-2026
+#Multi model AI (text+image+audio+video)
+#AI agents
+#automous systems
+#responsible and ethical AI
+#AI regulation and governance
+#Enterprise AI integration 
